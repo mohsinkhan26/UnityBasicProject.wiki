@@ -5,8 +5,8 @@ A boilerplate project that many games could take advantage of. As it is a basic 
 Also, It is structured properly with the namespace that it would not conflict with your code at any time.
 
 ### Module/Feature list: [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
-* **[Singleton](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Utilities/Singleton.cs)** - generic singleton which can be used to implement managers
-* **[TaskQueue](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Utilities/TaskQueue.cs)** - allows you to execute the tasks in Queue, without interrupting the previous task
+* **[Singleton](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/Singleton.cs)** - generic singleton which can be used to implement managers
+* **[TaskQueue](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/TaskQueue.cs)** - allows you to execute the tasks in Queue, without interrupting the previous task
 * **[SceneController](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Managers/SceneController.cs)** - which should be used to switch scenes
 * **[ReportEmail](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Utilities/ReportEmail.cs)** - email reporting module which allows you to mail console data to a given email address
 * **[GameLogger](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/GameLogger.cs)** - allows you to log with a lot of features like color, timestamp, italics, bold, etc.
