@@ -7,36 +7,36 @@ Also, It is structured properly with the namespace that it would not conflict wi
 ### Module/Feature list: [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
 * **[Singleton](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/Singleton.cs)** - generic singleton which can be used to implement managers
 * **[TaskQueue](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/TaskQueue.cs)** - allows you to execute the tasks in Queue, without interrupting the previous task
-* **[SceneController](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Managers/SceneController.cs)** - which should be used to switch scenes
-* **[ReportEmail](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Utilities/ReportEmail.cs)** - email reporting module which allows you to mail console data to a given email address
-* **[GameLogger](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/GameLogger.cs)** - allows you to log with a lot of features like color, timestamp, italics, bold, etc.
-* **[MonoExtension](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Extensions/MonoExtension.cs)** - includes a lot of extension methods like InvokeExtension, UpdateExtension, AlphaFade etc.
-* **[CountDown](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Utilities/CountDown.cs)** - using `IEnumerator` display timer which can set in Text/TMP_Text component and also returns the text with a boolean saying still counting or not
-* **[CountDownUpdate](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Utilities/CountDownUpdate.cs)** - using `Update` display timer which can set in Text/TMP_Text component and also returns the text with a boolean saying still counting or not
-* **[ToggleBehaviour](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Helpers/ToggleBehaviour.cs)** - allows you to enable & disable components, especially use it in your UIs
-* **[WebAudioClip](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Helpers/WebAudioClip.cs)** - allows you to download audio file from given URL
-* **[WebData](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Helpers/WebData.cs)** - allows you to download text data from given URL
+* **[SceneController](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Managers/SceneController.cs)** - which should be used to switch scenes
+* **[ReportEmail](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/ReportEmail.cs)** - email reporting module which allows you to mail console data to a given email address
+* **[GameLogger](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/GameLogger.cs)** - allows you to log with a lot of features like color, timestamp, italics, bold, etc.
+* **[MonoExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/MonoExtension.cs)** - includes a lot of extension methods like InvokeExtension, UpdateExtension, AlphaFade etc.
+* **[CountDown](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/CountDown.cs)** - using `IEnumerator` display timer which can set in Text/TMP_Text component and also returns the text with a boolean saying still counting or not
+* **[CountDownUpdate](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/CountDownUpdate.cs)** - using `Update` display timer which can set in Text/TMP_Text component and also returns the text with a boolean saying still counting or not
+* **[ToggleBehaviour](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Helpers/ToggleBehaviour.cs)** - allows you to enable & disable components, especially use it in your UIs
+* **[WebAudioClip](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Helpers/WebAudioClip.cs)** - allows you to download audio file from given URL
+* **[WebData](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Helpers/WebData.cs)** - allows you to download text data from given URL
 * **[MonoDirect](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/tree/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Samples~/MonoDirect/)** - *Deprecated due to ECS* - solution to Monobehaviour function callbacks (called through reflections) which can be slow in most cases and could be the reason for lag
 
 ### Editor Module/Feature list: [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
-* **[ButtonExtension](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Extensions/ButtonExtension.cs)** - extended Button component with Text and Animator field added
-* **[TextExtension](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Extensions/TextExtension.cs)** - extended Text component with text Id and Animator field added
-* **[ToggleExtension](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Extensions/ToggleExtension.cs)** - extended Toggle component to add support for Text and TextExtension to edit text of Toggle, Animator 
-* **[ToggleInputExtension](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Extensions/ToggleInputExtension.cs)** - extended Toggle component to add support for InputField, Animator 
-* **[SliderExtension](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Extensions/SliderExtension.cs)** - extended Slider component to add support for Label to edit text of Slider, Value and Animator 
-* [Anchors selected UI to corners](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Editor/Common/Scripts/Utilities/Anchor.cs)
-* Find [gameObjects which have missing scripts](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Editor/Common/Scripts/Utilities/FindMissingScripts.cs)
-* Find [nested gameObjects which have missing scripts - recursively](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Editor/Common/Scripts/Utilities/FindMissingScriptsRecursively.cs)
-* [Pivot set](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Editor/Common/Scripts/Utilities/SetPivot.cs)
+* **[ButtonExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/ButtonExtension.cs)** - extended Button component with Text and Animator field added
+* **[TextExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/TextExtension.cs)** - extended Text component with text Id and Animator field added
+* **[ToggleExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/ToggleExtension.cs)** - extended Toggle component to add support for Text and TextExtension to edit text of Toggle, Animator 
+* **[ToggleInputExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/ToggleInputExtension.cs)** - extended Toggle component to add support for InputField, Animator 
+* **[SliderExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/SliderExtension.cs)** - extended Slider component to add support for Label to edit text of Slider, Value and Animator 
+* [Anchors selected UI to corners](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Editor/Common/Scripts/Utilities/Anchor.cs)
+* Find [gameObjects which have missing scripts](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Editor/Common/Scripts/Utilities/FindMissingScripts.cs)
+* Find [nested gameObjects which have missing scripts - recursively](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Editor/Common/Scripts/Utilities/FindMissingScriptsRecursively.cs)
+* [Pivot set](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Editor/Common/Scripts/Utilities/SetPivot.cs)
 
 ### Mini Useful/Handy Functions list: [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
-* **[GameUtilities](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Utilities/GameUtilities.cs)**
+* **[GameUtilities](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/GameUtilities.cs)**
 * [x]  Enum parsing from string and int
 * [x]  Find mid-Point of passed two vectors
 * [x]  Parabolic path of the passed source and destination vector
 * [x]  Get Supported RenderTextures list
 * [x]  Get Supported Alpha RenderTextures list with formats
-* **[Utility](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Utilities/Utility.cs)**
+* **[Utility](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/Utility.cs)**
 * [x]  JSON Conversions From/To JSON
 * [x]  Time in seconds 
 * [x]  Unix Time
@@ -62,12 +62,12 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * [x]  Rotate Increment
 * [x]  Valid email check
 * [x]  Internet connection check
-* **[BringToFront](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Miscellaneous/BringToFront.cs)** - bring the UI to front `OnEnable`
-* **[DeactivateOnAwake](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Miscellaneous/DeactivateOnAwake.cs)** - deactivate gameObject on `Awake`
-* **[DontDestroyOnLoad](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Miscellaneous/DontDestroyOnLoad.cs)** - sets the gameObject as `DontDestroyOnLoad` in `Start`
-* **[FPSDisplay](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Miscellaneous/FPSDisplay.cs)** - shows FPS (frame per second) on UI using `OnGUI`
-* **[On3DObjectSelection](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Miscellaneous/On3DObjectSelection.cs)** - handy script to get the gameObject when selected/clicked
-* **[SelfDestroy](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Miscellaneous/SelfDestroy.cs)** - gameObject destry itself after passed time, handy for the particles
+* **[BringToFront](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/BringToFront.cs)** - bring the UI to front `OnEnable`
+* **[DeactivateOnAwake](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/DeactivateOnAwake.cs)** - deactivate gameObject on `Awake`
+* **[DontDestroyOnLoad](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/DontDestroyOnLoad.cs)** - sets the gameObject as `DontDestroyOnLoad` in `Start`
+* **[FPSDisplay](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/FPSDisplay.cs)** - shows FPS (frame per second) on UI using `OnGUI`
+* **[On3DObjectSelection](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/On3DObjectSelection.cs)** - handy script to get the gameObject when selected/clicked
+* **[SelfDestroy](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/SelfDestroy.cs)** - gameObject destry itself after passed time, handy for the particles
 
 ### Usage [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
 * Just download project or released plugin version
