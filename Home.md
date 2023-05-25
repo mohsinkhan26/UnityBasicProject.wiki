@@ -18,7 +18,7 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * **[WebData](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Helpers/WebData.cs)** - allows you to download text data from given URL
 * **[MonoDirect](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/tree/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Samples~/MonoDirect/)** - *Deprecated due to ECS* - solution to Monobehaviour function callbacks (called through reflections) which can be slow in most cases and could be the reason for lag
 
-### Editor Module/Feature list: [TOP](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/wikis/home#unity-basic-project)
+### Editor Module/Feature list: [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
 * **[ButtonExtension](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Extensions/ButtonExtension.cs)** - extended Button component with Text and Animator field added
 * **[TextExtension](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Extensions/TextExtension.cs)** - extended Text component with text Id and Animator field added
 * **[ToggleExtension](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Extensions/ToggleExtension.cs)** - extended Toggle component to add support for Text and TextExtension to edit text of Toggle, Animator 
@@ -29,7 +29,7 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * Find [nested gameObjects which have missing scripts - recursively](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Editor/Common/Scripts/Utilities/FindMissingScriptsRecursively.cs)
 * [Pivot set](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Editor/Common/Scripts/Utilities/SetPivot.cs)
 
-### Mini Useful/Handy Functions list: [TOP](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/wikis/home#unity-basic-project)
+### Mini Useful/Handy Functions list: [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
 * **[GameUtilities](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Utilities/GameUtilities.cs)**
 * [x]  Enum parsing from string and int
 * [x]  Find mid-Point of passed two vectors
@@ -69,19 +69,19 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * **[On3DObjectSelection](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Miscellaneous/On3DObjectSelection.cs)** - handy script to get the gameObject when selected/clicked
 * **[SelfDestroy](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/blob/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Runtime/Common/Scripts/Miscellaneous/SelfDestroy.cs)** - gameObject destry itself after passed time, handy for the particles
 
-### Usage [TOP](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/wikis/home#unity-basic-project)
+### Usage [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
 * Just download project or released plugin version
 * put/import it in your project
 * And start using the basic listed features
 * ***OR*** You can use this project as the starting point of your project
 * ***OR*** You can import from Package Manager by selecting the git option with URL using `master-upm` branch [https://github.com/mohsinkhan26/UnityBasicProject.git#master-upm](https://github.com/mohsinkhan26/UnityBasicProject.git#master-upm)
 
-### TODO [TOP](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/wikis/home#unity-basic-project)
+### TODO [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
 * A lot to come, stay tuned
 
-### Special Thanks [TOP](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/wikis/home#unity-basic-project)
+### Special Thanks [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
 * All the users who point mistakes and reported issues
 * All the users who provide feedback and suggestions to improve
 
 
-## Thanks for your support! [TOP](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/wikis/home#unity-basic-project)
+## Thanks for your support! [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
