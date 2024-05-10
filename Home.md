@@ -63,7 +63,18 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * [x]  Valid email check using MailAddress class
 * [x]  Valid email check for format using regex
 * [x]  Internet connection check
-* [x]  Highlight text
+* **[MiscExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extension/MiscExtension.cs)**
+* [x]  Case-sensitive string comparison
+* [x]  Concatenate string with StringBuilder
+* [x]  Get the first character of the sentence
+* [x]  First part of string till defined separator
+* [x]  Get file name without extension
+* [x]  Convert seconds to milliseconds and vice versa
+* [x]  Restrict text to limit
+* [x]  Round decimal digits till specific digits after zero
+* [x]  Check is Server codes
+* [x]  Highlight text with bold or colors
+* [x]  Return color from string with/without hash sign
 * **[BringToFront](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/BringToFront.cs)** - bring the UI to front `OnEnable`
 * **[DeactivateOnAwake](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/DeactivateOnAwake.cs)** - deactivate gameObject on `Awake`
 * **[DontDestroyOnLoad](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/DontDestroyOnLoad.cs)** - sets the gameObject as `DontDestroyOnLoad` in `Start`
