@@ -63,7 +63,7 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * [x]  Valid email check using MailAddress class
 * [x]  Valid email check for format using regex
 * [x]  Internet connection check
-* **[MiscExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extension/MiscExtension.cs)**
+* **[MiscExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/MiscExtension.cs)**
 * [x]  Case-sensitive string comparison
 * [x]  Concatenate string with StringBuilder
 * [x]  Get the first character of the sentence
