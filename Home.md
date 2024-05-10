@@ -8,11 +8,11 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * **[Singleton](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/Singleton.cs)** - generic singleton which can be used to implement managers
 * **[TaskQueue](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/TaskQueue.cs)** - allows you to execute the tasks in Queue, without interrupting the previous task
 * **[SceneController](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Managers/SceneController.cs)** - which should be used to switch scenes
-* **[ReportEmail](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/ReportEmail.cs)** - email reporting module which allows you to mail console data to a given email address
+* **[ReportEmail](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/ReportEmail.cs)** - email reporting module which allows you to mail console data to a given email address. Also you can test it in `Editor`
 * **[GameLogger](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/GameLogger.cs)** - allows you to log with a lot of features like color, timestamp, italics, bold, etc.
 * **[MonoExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/MonoExtension.cs)** - includes a lot of extension methods like InvokeExtension, UpdateExtension, AlphaFade etc.
 * **[CountDown](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/CountDown.cs)** - using `IEnumerator` display timer which can set in Text/TMP_Text component and also returns the text with a boolean saying still counting or not
-* **[CountDownUpdate](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/CountDownUpdate.cs)** - using `Update` display timer which can set in Text/TMP_Text component and also returns the text with a boolean saying still counting or not
+* **[CountDownUpdate](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Utilities/CountDownUpdate.cs)** - using `Update` display timer which can set in Text/TMP_Text component, returns the text with a boolean saying still counting or not and with remaining time
 * **[ToggleBehaviour](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Helpers/ToggleBehaviour.cs)** - allows you to enable & disable components, especially use it in your UIs
 * **[WebAudioClip](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Helpers/WebAudioClip.cs)** - allows you to download audio file from given URL
 * **[WebData](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Helpers/WebData.cs)** - allows you to download text data from given URL
@@ -46,10 +46,10 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * [x]  Time difference in seconds
 * [x]  Convert time in seconds (double) into words
 * [x]  Add days, hours, minutes, seconds in milliseconds
+* [x]  Date is already passed or not
 * [x]  File existence at persistent data path
 * [x]  Get persistent data path
 * [x]  Get streaming assets path
-* [x]  Highlight text
 * [x]  Remove children of the passed transform
 * [x]  Disable children of the passed transform
 * [x]  Disable GameObjects from the passed list
@@ -60,18 +60,20 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * [x]  Add prefix to list
 * [x]  Get sprite from Texture2D
 * [x]  Rotate Increment
-* [x]  Valid email check
+* [x]  Valid email check using MailAddress class
+* [x]  Valid email check for format using regex
 * [x]  Internet connection check
+* [x]  Highlight text
 * **[BringToFront](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/BringToFront.cs)** - bring the UI to front `OnEnable`
 * **[DeactivateOnAwake](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/DeactivateOnAwake.cs)** - deactivate gameObject on `Awake`
 * **[DontDestroyOnLoad](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/DontDestroyOnLoad.cs)** - sets the gameObject as `DontDestroyOnLoad` in `Start`
 * **[FPSDisplay](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/FPSDisplay.cs)** - shows FPS (frame per second) on UI using `OnGUI`
 * **[On3DObjectSelection](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/On3DObjectSelection.cs)** - handy script to get the gameObject when selected/clicked
-* **[SelfDestroy](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/SelfDestroy.cs)** - gameObject destry itself after passed time, handy for the particles
+* **[SelfDestroy](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/SelfDestroy.cs)** - gameObject destroy itself after passed time, handy for the particles
 
 ### Usage [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
-* Just download project or released plugin version
-* put/import it in your project
+* Just download the project or released plugin version
+* put/import it into your project
 * And start using the basic listed features
 * ***OR*** You can use this project as the starting point of your project
 * ***OR*** You can import from Package Manager by selecting the git option with URL using `master-upm` branch [https://github.com/mohsinkhan26/UnityBasicProject.git#master-upm](https://github.com/mohsinkhan26/UnityBasicProject.git#master-upm)
