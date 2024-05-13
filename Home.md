@@ -88,6 +88,7 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * **[FPSDisplay](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/FPSDisplay.cs)** - shows FPS (frame per second) on UI using `OnGUI`
 * **[On3DObjectSelection](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/On3DObjectSelection.cs)** - handy script to get the gameObject when selected/clicked
 * **[SelfDestroy](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/SelfDestroy.cs)** - gameObject destroy itself after passed time, handy for the particles
+* **[CustomParticleSystem](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/CustomParticleSystem.cs)** - custom particle system to edit features programmatically at run time
 
 ### Usage [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
 * Just download the project or released plugin version
