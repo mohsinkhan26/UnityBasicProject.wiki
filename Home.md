@@ -80,6 +80,8 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * [x]  Check is Server codes
 * [x]  Highlight text with bold or colors
 * [x]  Return color from string with/without hash sign
+* **[AcceptTextLimit](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/AcceptTextLimit.cs)** - turn red in case of unaccepted text limit
+* **[ShowAppVersion](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/ShowAppVersion.cs)** - show app version on the UI
 * **[BringToFront](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/BringToFront.cs)** - bring the UI to front `OnEnable`
 * **[DeactivateOnAwake](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/DeactivateOnAwake.cs)** - deactivate gameObject on `Awake`
 * **[DontDestroyOnLoad](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Miscellaneous/DontDestroyOnLoad.cs)** - sets the gameObject as `DontDestroyOnLoad` in `Start`
