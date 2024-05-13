@@ -19,11 +19,13 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * **[MonoDirect](https://gitlab.com/general-basic-projects-private/library-projects/unity-basic-project/tree/master-upm-proj/Unity%20Project/Packages/MK%20Unity%20Basics/Samples~/MonoDirect/)** - *Deprecated due to ECS* - solution to Monobehaviour function callbacks (called through reflections) which can be slow in most cases and could be the reason for lag
 
 ### Editor Module/Feature list: [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
-* **[ButtonExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/ButtonExtension.cs)** - extended Button component with Text and Animator field added
+* **[ButtonTMPExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/ButtonTMPExtension.cs)** - extended Button component with TMP_Text and Animator field added
 * **[TextExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/TextExtension.cs)** - extended Text component with text Id and Animator field added
 * **[ToggleExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/ToggleExtension.cs)** - extended Toggle component to add support for Text and TextExtension to edit text of Toggle, Animator 
 * **[ToggleInputExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/ToggleInputExtension.cs)** - extended Toggle component to add support for InputField, Animator 
-* **[SliderExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/SliderExtension.cs)** - extended Slider component to add support for Label to edit text of Slider, Value and Animator 
+* **[SliderTMPExtension](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Runtime/Common/Scripts/Extensions/SliderTMPExtension.cs)** - extended Slider component to add support for Label to edit TMP_Text of Slider, Value and Animator 
+* [Anchors selected UI to corners](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Editor/Common/Scripts/Utilities/Anchor.cs)
+* [RectTransformExtensions](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Editor/Common/Scripts/Utilities/RectTransformExtensions.cs)
 * [Anchors selected UI to corners](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Editor/Common/Scripts/Utilities/Anchor.cs)
 * Find [gameObjects which have missing scripts](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Editor/Common/Scripts/Utilities/FindMissingScripts.cs)
 * Find [nested gameObjects which have missing scripts - recursively](https://github.com/mohsinkhan26/UnityBasicProject/tree/master-upm/Editor/Common/Scripts/Utilities/FindMissingScriptsRecursively.cs)
