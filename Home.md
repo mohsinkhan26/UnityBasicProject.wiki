@@ -94,8 +94,8 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * Just download the project or released plugin version
 * put/import it into your project
 * And start using the basic listed features
+* ***OR*** RECOMMENDED: You can import from Package Manager by selecting the git option with URL using `master-upm` branch [https://github.com/mohsinkhan26/UnityBasicProject.git#master-upm](https://github.com/mohsinkhan26/UnityBasicProject.git#master-upm)
 * ***OR*** You can use this project as the starting point of your project
-* ***OR*** You can import from Package Manager by selecting the git option with URL using `master-upm` branch [https://github.com/mohsinkhan26/UnityBasicProject.git#master-upm](https://github.com/mohsinkhan26/UnityBasicProject.git#master-upm)
 
 ### TODO [TOP](https://github.com/mohsinkhan26/UnityBasicProject/wiki#unity-basic-project)
 * A lot to come, stay tuned
