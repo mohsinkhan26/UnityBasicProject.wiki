@@ -46,6 +46,7 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * [x]  Time difference in seconds
 * [x]  Convert time in seconds (double) into words
 * [x]  Add days, hours, minutes, seconds in milliseconds
+* [x]  Convert seconds to milliseconds and vice versa
 * [x]  Date is already passed or not
 * [x]  File existence at persistent data path
 * [x]  Get persistent data path
@@ -55,9 +56,6 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * [x]  Disable GameObjects from the passed list
 * [x]  Get Active Object from the list
 * [x]  Get Active object from the list, if none then create one
-* [x]  Reverse the passed string
-* [x]  String is new in the list
-* [x]  Add prefix to list
 * [x]  Get sprite from Texture2D
 * [x]  Rotate Increment
 * [x]  Valid email check using MailAddress class
@@ -69,7 +67,9 @@ Also, It is structured properly with the namespace that it would not conflict wi
 * [x]  Get the first character of the sentence
 * [x]  First part of string till defined separator
 * [x]  Get file name without extension
-* [x]  Convert seconds to milliseconds and vice versa
+* [x]  Reverse the passed string
+* [x]  String is new in the list
+* [x]  Add prefix to list
 * [x]  Restrict text to limit
 * [x]  Round decimal digits till specific digits after zero
 * [x]  Check is Server codes
